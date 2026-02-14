@@ -51,7 +51,7 @@ app.use(async (ctx, next) => {
 
 app.use(imageRouter.routes())
 
-app.listen(3001)
+app.listen(3000)
 
 console.log("json")
 console.log()
