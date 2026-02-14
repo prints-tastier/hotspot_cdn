@@ -17,6 +17,8 @@ const imageRouter = new Router({
 });
 
 imageRouter.get("/:file", async ctx => {
+    console.log("GET file");
+
     const {file} = ctx.request.params;
 
     let getCommand = new GetObjectCommand({
